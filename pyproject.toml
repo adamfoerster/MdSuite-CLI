@@ -1,0 +1,17 @@
+[project]
+name = "mdsuite-cli"
+version = "0.1.0"
+description = "Command-line tool for the Markdown vaults of the MdSuite apps (MdBible, MdCalendar, MdHabits, MdMoney, MdPrayer)"
+requires-python = ">=3.8"
+dependencies = ["mdsuite-api"]
+
+[project.scripts]
+mdsuite-cli = "mdsuite_cli.main:main"
+mdx = "mdsuite_cli.main:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["mdsuite_cli"]
